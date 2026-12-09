@@ -1,0 +1,63 @@
+MY WALLET — HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG (v1.0)
+=================================================
+
+1. CÀI MIỄN PHÍ LÊN IPHONE
+- Giải nén MY-WALLET-v1.zip trên máy tính.
+- Đăng ký/đăng nhập https://github.com bằng tài khoản miễn phí.
+- Tạo repository mới tên my-wallet, chọn Public (chỉ đăng mã nguồn,
+  KHÔNG đăng file sao lưu hay dữ liệu tài chính cá nhân).
+- Mở repository, chọn Add file > Upload files. Tải lên các file
+  index.html, app.js, style.css, manifest.webmanifest, sw.js và thư mục icons.
+  Giữ đúng cấu trúc thư mục: index.html phải nằm ngay ở gốc repository,
+  icons/icon-192.png và icons/icon-512.png phải nằm trong thư mục icons.
+- Commit changes vào nhánh main.
+- Settings > Pages > Build and deployment > Source: Deploy from a branch.
+  Chọn main và /(root), sau đó Save.
+- Khi GitHub Pages báo triển khai thành công, lấy đường dẫn dạng
+  https://TEN-TAI-KHOAN.github.io/my-wallet/ (thay TEN-TAI-KHOAN bằng tên thật).
+- Trên iPhone mở đường dẫn bằng Safari, nhấn Chia sẻ > Thêm vào MH chính
+  (Add to Home Screen). Nếu có tùy chọn Open as Web App, bật lên và nhấn Thêm.
+- Mở MY WALLET từ màn hình chính khi đang có Internet, chờ tài nguyên tải xong.
+  Sau đó đóng app, bật chế độ máy bay, mở lại app và thử ghi một giao dịch mẫu.
+  Nếu không mở được offline, kết nối lại, mở app và kiểm tra đường dẫn/cài đặt.
+
+2. NHẬP CHI TIÊU BẰNG GIỌNG NÓI
+- Vào Cài đặt iPhone > Cài đặt chung > Bàn phím, bật Đọc chính tả (Dictation),
+  thêm bàn phím tiếng Việt nếu cần.
+- Trong MY WALLET, chạm ô nhập. Bấm biểu tượng micro TRÊN BÀN PHÍM iPhone
+  (không phải icon trang trí trong app). Nói tự nhiên bằng tiếng Việt.
+- Ví dụ: Hôm nay ăn sáng 35 nghìn, đổ xăng 50 nghìn, cà phê 30k, ăn tối 80 nghìn.
+- Bấm Phân tích & ghi chi tiêu, kiểm tra số tiền, danh mục, ví và ngày rồi Xác nhận lưu.
+- Có thể nhập: Vừa nhận lương 15 triệu / Hôm qua ăn lẩu 200k /
+  Mua quần áo hết 1 triệu 2 / Tôi còn bao nhiêu tiền?
+- Các khoản không nói rõ ví sẽ vào ví đầu tiên (mặc định Tiền mặt).
+  Đổi ví ở bước kiểm tra nếu cần. Giao dịch chuyển ví dùng nút Chuyển ví.
+- Nhận diện bằng quy tắc tiếng Việt chạy trên máy; không phải ChatGPT.
+  Các cách nói phức tạp hoặc mơ hồ có thể được hiểu sai. Luôn kiểm tra trước khi lưu.
+- Khả năng đọc chính tả tiếng Việt khi không có mạng phụ thuộc vào iPhone/iOS.
+  Nếu mic không hoạt động khi offline, nhập bằng bàn phím; các chức năng khác
+  được thiết kế để chạy offline. Khuyến nghị dùng iOS 17 trở lên.
+
+3. THIẾT LẬP VÀ BẢO QUẢN DỮ LIỆU
+- Thiết lập số dư ban đầu một lần; số này không tính vào thu nhập tháng.
+- Số dư tổng = tổng số dư ban đầu + thu - chi. Chuyển ví không tính thu/chi.
+- Công nợ theo dõi riêng, không tự làm thay đổi số dư. Ghi dòng tiền riêng nếu cần.
+- Khoản định kỳ nhắc khi mở app, chỉ ghi giao dịch sau xác nhận; không thông báo nền.
+- Cài đặt > Xuất file để lưu JSON vào Tệp. Sao lưu thường xuyên.
+- Nhập file sẽ thay thế dữ liệu hiện tại, có xác nhận. Không chia sẻ file JSON.
+- Mã nguồn công khai trên GitHub; dữ liệu giao dịch lưu IndexedDB trên thiết bị,
+  không được app gửi lên máy chủ. Không có mật khẩu app; bảo vệ iPhone bằng khóa màn hình.
+- Dữ liệu có thể mất nếu xóa dữ liệu web/app, đổi thiết bị hoặc iOS dọn bộ nhớ.
+  Dữ liệu Safari và app trên màn hình chính có thể tách riêng, hãy dùng cùng một app.
+
+4. TÌNH TRẠNG KIỂM THỬ
+- Đã kiểm tra cú pháp JavaScript và 8 mẫu nhận diện số tiền, phép tính số dư,
+  chuyển ví, sửa giao dịch và thu nhập bằng Node.js.
+- Chưa kiểm thử end-to-end trên iPhone/Safari hoặc xác nhận offline thực tế;
+  môi trường kiểm thử trình duyệt ở đây chặn truy cập máy chủ cục bộ.
+- Đây là bản v1 để dùng thử. Trước khi nhập dữ liệu thật, thực hiện bài test
+  chế độ máy bay và xuất/nhập bản sao lưu mẫu.
+
+5. TÀI LIỆU
+https://docs.github.com/en/pages/getting-started-with-github-pages
+https://github.com/
